@@ -129,9 +129,7 @@ The project provided practical experience in STM32 firmware development, periphe
 | Detail            | Information                                                |
 | ----------------- | ---------------------------------------------------------- |
 | Organization      | Emertxe Information Technologies                           |
-| Internship Domain | Embedded Systems                                           |
-| Start Date        | 2 June 2026                                                |
-| End Date          | 3 July 2026                                                |
+| Internship Domain | Embedded Systems                                           |                                             |
 | Project           | Real-Time Electric Vehicle Dashboard & ADAS Warning System |
 
 ---
