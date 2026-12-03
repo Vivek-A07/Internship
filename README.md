@@ -67,8 +67,6 @@ The STM32 microcontroller handles sensor inputs, vehicle parameter processing, c
 
 ## 5. Project Screenshots
 
-## 5. Project Screenshots
-
 ### 5.1 STM32CubeIDE – Pin Configuration
 
 <p align="center">
