@@ -32,7 +32,7 @@ Developed a simulated Electric Vehicle (EV) monitoring system using STM32 to mon
 
 STM32 simulation environment with vehicle parameter inputs, ultrasonic sensors, LEDs, and UART terminal.
 
-![PICSimLab Setup](images/picsimlab-setup.png)
+![PICSimLab Setup](images/picsimlab.png)
 
 #### 2. EV ADAS Dashboard
 
