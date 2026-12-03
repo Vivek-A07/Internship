@@ -67,37 +67,47 @@ The STM32 microcontroller handles sensor inputs, vehicle parameter processing, c
 
 ## 5. Project Screenshots
 
-### 5.1 PICSimLab Simulation Setup
+## 5. Project Screenshots
 
-<p align="center">
-  <img src="./images/picsimlab.png" width="550" alt="PICSimLab Simulation Setup">
-</p>
-
-<p align="center"><em>STM32 simulation environment with vehicle inputs, ultrasonic sensors and UART terminal.</em></p>
-
-### 5.2 EV ADAS Dashboard
-
-<p align="center">
-  <img src="./images/ev-adas-dashboard.png" width="650" alt="EV ADAS Dashboard">
-</p>
-
-<p align="center"><em>Python dashboard displaying vehicle parameters and ADAS alerts.</em></p>
-
-### 5.3 STM32 Pin Configuration
+### 5.1 STM32CubeIDE – Pin Configuration
 
 <p align="center">
   <img src="./images/stm32-pin-config.png" width="450" alt="STM32 Pin Configuration">
 </p>
 
-<p align="center"><em>STM32F103C8T6 pin configuration.</em></p>
+<p align="center"><em>STM32F103C8T6 GPIO and peripheral pin configuration.</em></p>
 
-### 5.4 Clock Configuration
+### 5.2 STM32CubeIDE – Clock Configuration
 
 <p align="center">
-  <img src="./images/clock-config.png" width="550" alt="STM32 Clock Configuration">
+  <img src="./images/clock-config.png" width="600" alt="STM32 Clock Configuration">
 </p>
 
-<p align="center"><em>STM32 system clock configuration at 72 MHz.</em></p>
+<p align="center"><em>System clock configuration at 72 MHz.</em></p>
+
+### 5.3 PICSimLab Simulation Setup
+
+<p align="center">
+  <img src="./images/picsimlab.png" width="600" alt="PICSimLab Simulation Setup">
+</p>
+
+<p align="center"><em>STM32 simulation with vehicle inputs, ultrasonic sensors, LEDs and UART terminal.</em></p>
+
+### 5.4 Virtual COM Port Connectivity
+
+<p align="center">
+  <img src="./images/virtual-serial-ports.png" width="650" alt="Virtual Serial Port Configuration">
+</p>
+
+<p align="center"><em>COM1–COM4 virtual serial port configuration for UART communication.</em></p>
+
+### 5.5 EV ADAS Dashboard
+
+<p align="center">
+  <img src="./images/ev-adas-dashboard.png" width="700" alt="EV ADAS Dashboard">
+</p>
+
+<p align="center"><em>Python dashboard displaying vehicle parameters, battery status and ADAS alerts.</em></p>
 
 ### 5.5 Virtual Serial Port Configuration
 
@@ -106,6 +116,7 @@ The STM32 microcontroller handles sensor inputs, vehicle parameter processing, c
 </p>
 
 <p align="center"><em>Virtual COM1–COM4 port configuration for UART communication.</em></p>
+
 ## 6. Project Outcome
 
 Successfully developed and tested a simulated EV monitoring system that combines vehicle parameter monitoring, ultrasonic obstacle detection, ADAS warning logic, and UART-based communication with a Python dashboard.
