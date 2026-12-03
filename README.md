@@ -107,14 +107,6 @@ The STM32 microcontroller handles sensor inputs, vehicle parameter processing, c
 
 <p align="center"><em>Python dashboard displaying vehicle parameters, battery status and ADAS alerts.</em></p>
 
-### 5.5 Virtual Serial Port Configuration
-
-<p align="center">
-  <img src="./images/virtual-serial-ports.png" width="650" alt="Virtual Serial Ports">
-</p>
-
-<p align="center"><em>Virtual COM1–COM4 port configuration for UART communication.</em></p>
-
 ## 6. Project Outcome
 
 Successfully developed and tested a simulated EV monitoring system that combines vehicle parameter monitoring, ultrasonic obstacle detection, ADAS warning logic, and UART-based communication with a Python dashboard.
