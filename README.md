@@ -1,72 +1,135 @@
-# Internship – Embedded Systems
+# Real-Time Electric Vehicle Dashboard & ADAS Warning System
 
-This repository contains the project completed during my Embedded Systems Internship at **Emertxe Information Technologies**.
+An Embedded Systems internship project developed at **Emertxe Information Technologies** using STM32, Embedded C, ultrasonic sensors, and UART communication.
 
-## Project: Real-Time Electric Vehicle Dashboard & ADAS Warning System
+## 1. Project Overview
 
-### Overview
+This project focuses on developing a simulated Electric Vehicle (EV) monitoring system with Advanced Driver Assistance System (ADAS) features.
 
-Developed a simulated Electric Vehicle (EV) monitoring system using STM32 to monitor vehicle parameters and generate driver safety alerts through ADAS features.
+The system monitors vehicle parameters such as speed, battery State of Charge (SOC), acceleration, braking, and motor temperature. It also uses ultrasonic sensors to detect nearby obstacles and generate safety alerts.
 
-### Key Contributions
+The STM32 microcontroller handles sensor inputs, vehicle parameter processing, collision detection, and communication with a Python-based dashboard.
 
-- Developed STM32 firmware in C to interface HC-SR04 ultrasonic sensors and detect nearby obstacles.
-- Used UART communication to send vehicle speed, battery State of Charge (SOC), and motor data to a Python dashboard.
-- Implemented distance-threshold logic and Time-to-Collision (TTC) calculations for Forward Collision Warning (FCW) and Blind-Spot Detection.
-- Tested the system using PICSimLab simulation.
+## 2. Key Features
 
-### Technologies Used
+- Real-time monitoring of vehicle speed, battery SOC, acceleration, braking, and motor temperature.
+- Obstacle detection using HC-SR04 ultrasonic sensors.
+- Forward Collision Warning (FCW) using distance and Time-to-Collision (TTC) calculations.
+- Blind-Spot Detection using side ultrasonic sensors.
+- UART communication for transferring vehicle data and ADAS alerts.
+- Python dashboard for displaying vehicle parameters and warning information.
+- Simulation and testing using PICSimLab.
 
-- **Programming:** Embedded C
-- **Microcontroller:** STM32F103C8T6
-- **IDE:** STM32CubeIDE
-- **Communication:** UART
-- **Sensors:** HC-SR04 Ultrasonic Sensor
-- **Dashboard:** Python
-- **Simulation:** PICSimLab
-- **Serial Communication:** Virtual Serial Ports Emulator
+## 3. Hardware and Software Used
 
-### Project Screenshots
+| Component            | Description                   |
+| -------------------- | ----------------------------- |
+| Microcontroller      | STM32F103C8T6                 |
+| Programming Language | Embedded C                    |
+| Development IDE      | STM32CubeIDE                  |
+| Ultrasonic Sensors   | HC-SR04                       |
+| Communication        | UART                          |
+| Dashboard            | Python                        |
+| Simulation           | PICSimLab                     |
+| Virtual COM Ports    | Virtual Serial Ports Emulator |
 
-#### 1. PICSimLab Simulation Setup
+## 4. System Implementation
 
-STM32 simulation environment with vehicle parameter inputs, ultrasonic sensors, LEDs, and UART terminal.
+### A. Vehicle Parameter Monitoring
 
-![PICSimLab Setup](images/picsimlab.png)
+- Used STM32 GPIO and ADC peripherals to read vehicle parameter inputs.
+- Processed acceleration, braking, battery SOC, and motor temperature values.
+- Monitored vehicle speed and other parameters for dashboard display.
 
-#### 2. EV ADAS Dashboard
+### B. Obstacle Detection
 
-Python dashboard displaying vehicle speed, battery SOC, motor parameters, and ADAS alerts.
+- Interfaced three HC-SR04 ultrasonic sensors for front, left, and right obstacle detection.
+- Measured obstacle distances and compared them with predefined thresholds.
+- Used the distance readings to identify potential collision risks.
 
-![EV ADAS Dashboard](images/ev-adas-dashboard.png)
+### C. ADAS Warning Logic
 
-#### 3. STM32 Pin Configuration
+- Implemented Time-to-Collision (TTC) calculations using obstacle distance and vehicle speed.
+- Generated Forward Collision Warning (FCW) alerts based on collision risk.
+- Used left and right sensor readings for Blind-Spot Detection.
 
-STM32F103C8T6 pin configuration for sensor interfacing, GPIO, and UART communication.
+### D. UART Communication
 
-![STM32 Pin Configuration](images/stm32-pin-config.png)
+- Configured USART1 on STM32 for serial communication.
+- Used a virtual COM port pair (COM1 and COM4) to establish serial communication.
+- Transmitted vehicle parameters and ADAS alerts to a Python dashboard.
 
-#### 4. Clock Configuration
+### E. Dashboard Development
 
-STM32 clock configuration with a 72 MHz system clock and peripheral clock settings.
+- Developed a Python-based dashboard to display vehicle information.
+- Displayed vehicle speed, battery SOC, motor temperature, and other EV parameters.
+- Added visual indicators for ADAS alerts and vehicle status.
 
-![Clock Configuration](images/clock-config.png)
+## 5. Project Screenshots
 
-#### 5. Virtual Serial Port Configuration
+### 5.1 PICSimLab Simulation Setup
 
-Configured a virtual COM1–COM4 port pair using Virtual Serial Ports Emulator for UART communication testing.
+\<p align="center">   \<img src="images/picsimlab.png" width="600" alt="PICSimLab simulation setup"> \</p>
 
-![Virtual Serial Ports](images/virtual-serial-ports.png)
+\<p align="center">\<em>STM32 simulation with vehicle inputs, ultrasonic sensors, LEDs, and UART terminal.\</em>\</p>
 
-### Project Outcome
+### 5.2 EV ADAS Dashboard
 
-Built a working simulation demonstrating real-time vehicle parameter monitoring and ADAS warning features using PICSimLab.
+\<p align="center">   \<img src="images/ev-adas-dashboard.png" width="700" alt="EV ADAS dashboard"> \</p>
+
+\<p align="center">\<em>Python dashboard displaying vehicle parameters and ADAS warning information.\</em>\</p>
+
+### 5.3 STM32 Pin Configuration
+
+\<p align="center">   \<img src="images/stm32-pin-config.png" width="500" alt="STM32 pin configuration"> \</p>
+
+\<p align="center">\<em>STM32F103C8T6 GPIO and peripheral pin configuration.\</em>\</p>
+
+### 5.4 Clock Configuration
+
+\<p align="center">
+&#x20; \<img src="images/clock-config.png" width="650" alt="STM32 clock configuration">
+\</p>
+
+\<p align="center">\<em>STM32 system clock configured at 72 MHz.\</em>\</p>
+
+### 5.5 Virtual Serial Port Configuration
+
+\<p align="center">
+&#x20; \<img src="images/virtual-serial-ports.png" width="700" alt="Virtual serial port configuration">
+\</p>
+
+\<p align="center">\<em>COM1–COM4 virtual serial port pair configured for UART communication testing.\</em>\</p>
+
+## 6. Project Outcome
+
+Successfully developed and tested a simulated EV monitoring system that combines vehicle parameter monitoring, ultrasonic obstacle detection, ADAS warning logic, and UART-based communication with a Python dashboard.
+
+The project provided practical experience in STM32 firmware development, peripheral interfacing, serial communication, and automotive embedded systems.
+
+## 7. Skills Gained
+
+- Embedded C Programming
+- STM32 Microcontroller Programming
+- STM32 HAL Peripherals
+- GPIO and ADC Interfacing
+- UART Communication
+- Ultrasonic Sensor Interfacing
+- Embedded System Simulation
+- Basic Automotive ADAS Concepts
+
+## 8. Internship Details
+
+| Detail            | Information                                                |
+| ----------------- | ---------------------------------------------------------- |
+| Organization      | Emertxe Information Technologies                           |
+| Internship Domain | Embedded Systems                                           |
+| Start Date        | 2 June 2026                                                |
+| End Date          | 3 July 2026                                                |
+| Project           | Real-Time Electric Vehicle Dashboard & ADAS Warning System |
 
 ---
 
-### Internship Details
+**Author:** Vivek 
 
-- **Organization:** Emertxe Information Technologies
-- **Domain:** Embedded Systems
-- **Duration:** 2 June 2026 – 3 July 2026
-- **Project:** Real-Time Electric Vehicle Dashboard & ADAS Warning System
+**Domain:** Embedded Systems | Firmware Development | Automotive Electronics
