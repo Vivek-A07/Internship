@@ -69,38 +69,43 @@ The STM32 microcontroller handles sensor inputs, vehicle parameter processing, c
 
 ### 5.1 PICSimLab Simulation Setup
 
-\<p align="center">   \<img src="images/picsimlab.png" width="600" alt="PICSimLab simulation setup"> \</p>
+<p align="center">
+  <img src="./images/picsimlab.png" width="550" alt="PICSimLab Simulation Setup">
+</p>
 
-\<p align="center">\<em>STM32 simulation with vehicle inputs, ultrasonic sensors, LEDs, and UART terminal.\</em>\</p>
+<p align="center"><em>STM32 simulation environment with vehicle inputs, ultrasonic sensors and UART terminal.</em></p>
 
 ### 5.2 EV ADAS Dashboard
 
-\<p align="center">   \<img src="images/ev-adas-dashboard.png" width="700" alt="EV ADAS dashboard"> \</p>
+<p align="center">
+  <img src="./images/ev-adas-dashboard.png" width="650" alt="EV ADAS Dashboard">
+</p>
 
-\<p align="center">\<em>Python dashboard displaying vehicle parameters and ADAS warning information.\</em>\</p>
+<p align="center"><em>Python dashboard displaying vehicle parameters and ADAS alerts.</em></p>
 
 ### 5.3 STM32 Pin Configuration
 
-\<p align="center">   \<img src="images/stm32-pin-config.png" width="500" alt="STM32 pin configuration"> \</p>
+<p align="center">
+  <img src="./images/stm32-pin-config.png" width="450" alt="STM32 Pin Configuration">
+</p>
 
-\<p align="center">\<em>STM32F103C8T6 GPIO and peripheral pin configuration.\</em>\</p>
+<p align="center"><em>STM32F103C8T6 pin configuration.</em></p>
 
 ### 5.4 Clock Configuration
 
-\<p align="center">
-&#x20; \<img src="images/clock-config.png" width="650" alt="STM32 clock configuration">
-\</p>
+<p align="center">
+  <img src="./images/clock-config.png" width="550" alt="STM32 Clock Configuration">
+</p>
 
-\<p align="center">\<em>STM32 system clock configured at 72 MHz.\</em>\</p>
+<p align="center"><em>STM32 system clock configuration at 72 MHz.</em></p>
 
 ### 5.5 Virtual Serial Port Configuration
 
-\<p align="center">
-&#x20; \<img src="images/virtual-serial-ports.png" width="700" alt="Virtual serial port configuration">
-\</p>
+<p align="center">
+  <img src="./images/virtual-serial-ports.png" width="650" alt="Virtual Serial Ports">
+</p>
 
-\<p align="center">\<em>COM1–COM4 virtual serial port pair configured for UART communication testing.\</em>\</p>
-
+<p align="center"><em>Virtual COM1–COM4 port configuration for UART communication.</em></p>
 ## 6. Project Outcome
 
 Successfully developed and tested a simulated EV monitoring system that combines vehicle parameter monitoring, ultrasonic obstacle detection, ADAS warning logic, and UART-based communication with a Python dashboard.
