@@ -300,6 +300,7 @@ Testing covers:
 <p align="center">
   <img src="./images/ev-adas-dashboard.png" width="600" height="350" alt="EV ADAS Dashboard">
 </p>
+
 ## 10. Project Outcomes
 
 - Gained practical experience in STM32 firmware development using Embedded C.
