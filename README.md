@@ -277,16 +277,16 @@ Testing covers:
 ## 9. Project Screenshots
 
 ### STM32CubeIDE – Pin Configuration
-![STM32 Pin Configuration](./stm32-pin-config.png)
+![STM32 Pin Configuration](images/stm32-pin-config.png)
 
 ### Clock Configuration
-![Clock Configuration](./clock-config.png)
+![Clock Configuration](images/clock-config.png)
 
 ### PICSimLab Simulation
-![PICSimLab Simulation](./picsimlab.png)
+![PICSimLab Simulation](images/picsimlab.png)
 
 ### UART Communication
-![Virtual COM Port Configuration](./virtual-serial-ports.png)
+![Virtual COM Port Configuration](images/virtual-serial-ports.png)
 
 ### Python EV ADAS Dashboard
 ![EV ADAS Dashboard](images/ev-adas-dashboard.png)
