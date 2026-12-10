@@ -277,20 +277,29 @@ Testing covers:
 ## 9. Project Screenshots
 
 ### STM32CubeIDE – Pin Configuration
-![STM32 Pin Configuration](images/stm32-pin-config.png)
+<p align="center">
+  <img src="./images/stm32-pin-config.png" width="600" height="350" alt="STM32 Pin Configuration">
+</p>
 
 ### Clock Configuration
-![Clock Configuration](images/clock-config.png)
+<p align="center">
+  <img src="./images/clock-config.png" width="600" height="350" alt="Clock Configuration">
+</p>
 
 ### PICSimLab Simulation
-![PICSimLab Simulation](images/picsimlab.png)
+<p align="center">
+  <img src="./images/picsimlab.png" width="600" height="350" alt="PICSimLab Simulation">
+</p>
 
 ### UART Communication
-![Virtual COM Port Configuration](images/virtual-serial-ports.png)
+<p align="center">
+  <img src="./images/virtual-serial-ports.png" width="600" height="350" alt="Virtual COM Port Configuration">
+</p>
 
 ### Python EV ADAS Dashboard
-![EV ADAS Dashboard](images/ev-adas-dashboard.png)
-
+<p align="center">
+  <img src="./images/ev-adas-dashboard.png" width="600" height="350" alt="EV ADAS Dashboard">
+</p>
 ## 10. Project Outcomes
 
 - Gained practical experience in STM32 firmware development using Embedded C.
