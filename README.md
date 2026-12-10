@@ -289,7 +289,7 @@ Testing covers:
 ![Virtual COM Port Configuration](./virtual-serial-ports.png)
 
 ### Python EV ADAS Dashboard
-![EV ADAS Dashboard](./ev-adas-dashboard.png)
+![EV ADAS Dashboard](images/ev-adas-dashboard.png)
 
 ## 10. Project Outcomes
 
